@@ -27,7 +27,7 @@
 > Hands on:
 * 	Exploring SAP UI5 controls
 * 	i18n
-*	Data binding
+*	Data Binding
 * 	Navigation
 * 	Routing
 
