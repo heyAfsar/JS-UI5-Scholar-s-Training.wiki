@@ -12,7 +12,7 @@ objects
 
 ## 2. Basic Syntax
 * ### Data Types
-**The latest ECMAScript standard defines seven data types:**
+**The ECMAScript standard defines six data types:**
 
 _Six data types that are primitives:_
 1. Boolean
@@ -20,23 +20,32 @@ _Six data types that are primitives:_
 3. Undefined
 4. Number
 5. String
-6. Symbol (new in ECMAScript 2015)
-7. Object
+6. Objects
 
-```
-var foo;         // foo is undefined
-var foo = 42;    // foo is now a number
-var foo = 'bar'; // foo is now a string
-var foo = true;  // foo is now a boolean
-````
+* ### Variables & Operators
+**JavaScript is a loosely typed or a dynamic language. Variables in JavaScript are not directly associated with any particular value type, and any variable can be assigned (and re-assigned) values of all types:**
+
 ```
 var x, y;          // How to declare variables
 x = 5; y = 6;      // How to assign values
 z = x + y;         // How to compute values
 ````
+```
+var foo;         // foo is undefined
+var foo = 42;    // foo is now a number
+var foo = 'bar'; // foo is now a string
+var foo = true;  // foo is now a boolean
 
-* ### Variables and Operation
-**JavaScript is a loosely typed or a dynamic language. Variables in JavaScript are not directly associated with any particular value type, and any variable can be assigned (and re-assigned) values of all types:**
+var foo = {firstName:"John", lastName:"Doe"};    // Object
+````
+**Operator**
++	Addition
+-	Subtraction
+*	Multiplication
+/	Division
+%	Modulus (Remainder)
+++	Increment
+--	Decrement
 
 * ### Conditions
 * ### Loops
