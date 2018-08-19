@@ -1,3 +1,5 @@
+Welcome to the JS-UI5-Scholars-Training wiki!
+
 ## Here's why we use: 
   1. **HTML** to define the content of web pages
 
