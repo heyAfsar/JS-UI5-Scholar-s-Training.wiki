@@ -1,6 +1,44 @@
 Welcome to the JS-UI5-Scholars-Training wiki!
-1. HTML to define the content of web pages
 
-2. CSS to specify the layout of web pages
+# JavaScript
 
-3. JavaScript to program the behavior of web pages
+## 1. introduction
+* JavaScript to program the behavior of web pages
+* JavaScript is most commonly used as a client side scripting language. This means that JavaScript code is written into an HTML page. When a user requests an HTML page with JavaScript in it, the script is sent to the browser and it's up to the browser to do something with it.
+* JavaScript can load content into the document if and when the user needs it, without reloading the entire page — this is commonly referred to as Ajax.
+
+The fact that the script is in the HTML page means that your scripts can be seen and copied by whoever views your page. Nonetheless, to my mind this openness is a great advantage, because the flip side is that you can view, study and use any JavaScript you encounter on the WWW.
+objects
+
+## 2. Basic Syntax
+* ### Data Types
+**The latest ECMAScript standard defines seven data types:**
+
+_Six data types that are primitives:_
+1. Boolean
+2. Null
+3. Undefined
+4. Number
+5. String
+6. Symbol (new in ECMAScript 2015)
+7. Object
+
+```
+var foo;         // foo is undefined
+var foo = 42;    // foo is now a number
+var foo = 'bar'; // foo is now a string
+var foo = true;  // foo is now a boolean
+````
+```
+var x, y;          // How to declare variables
+x = 5; y = 6;      // How to assign values
+z = x + y;         // How to compute values
+````
+
+* ### Variables and Operation
+**JavaScript is a loosely typed or a dynamic language. Variables in JavaScript are not directly associated with any particular value type, and any variable can be assigned (and re-assigned) values of all types:**
+
+* ### Conditions
+* ### Loops
+* ### Methods
+
