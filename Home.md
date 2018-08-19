@@ -27,10 +27,10 @@
 > Hands on:
 * 	Exploring SAP UI5 controls
 * 	i18n
-*	Data Binding
+*	Data binding
 * 	Navigation
 * 	Routing
 
 ## Day 4:
-Develop a UI5 Application
+* Develop a UI5 Application
 
