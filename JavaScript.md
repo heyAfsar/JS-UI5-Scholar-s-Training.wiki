@@ -48,7 +48,14 @@ var foo = {firstName:"John", lastName:"Doe"};    // Object
 --	Decrement</pre>
 
 * ### Conditions
-if( cond<sup>n</sup> ){}
+<pre>if( cond<sup>n</sup> ){
+     //statements
+}else  if ( cond<sup>n</sup>){
+     //statements
+}else { // stmt }<pre>
 * ### Loops
+while( cond<sup>n</sup> ){
+     //stmt
+}
 * ### Methods
 
