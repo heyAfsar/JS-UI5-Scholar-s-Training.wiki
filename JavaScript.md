@@ -48,6 +48,7 @@ var foo = {firstName:"John", lastName:"Doe"};    // Object
 --	Decrement</pre>
 
 * ### Conditions
+if( cond<sup>n</sup> ){}
 * ### Loops
 * ### Methods
 
