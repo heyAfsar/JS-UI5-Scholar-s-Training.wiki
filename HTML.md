@@ -1,4 +1,4 @@
-## Important facts, we use: 
+## Here's why we use: 
   1. **HTML** to define the content of web pages
 
    2. **CSS** to specify the layout of web pages
