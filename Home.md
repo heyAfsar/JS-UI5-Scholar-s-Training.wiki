@@ -18,9 +18,9 @@
 * 	Web IDE tour
 * 	Project Structure
 * 	Sap Demo Kit
-> Other online references
+> Other Online References
 
-> Project creation
+> Project Creation
 
 > Visual Editor
 
