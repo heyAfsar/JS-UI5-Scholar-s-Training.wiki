@@ -23,13 +23,13 @@ _Six data types that are primitives:_
 6. Objects
 
 * ### Variables & Operators
-**JavaScript is a loosely typed or a dynamic language. Variables in JavaScript are not directly associated with any particular value type, and any variable can be assigned (and re-assigned) values of all types:**
 
 ```
 var x, y;          // How to declare variables
 x = 5; y = 6;      // How to assign values
 z = x + y;         // How to compute values
 ````
+**JavaScript is a loosely typed or a dynamic language. Variables in JavaScript are not directly associated with any particular value type, and any variable can be assigned (and re-assigned) values of all types:**
 ```
 var foo;         // foo is undefined
 var foo = 42;    // foo is now a number
