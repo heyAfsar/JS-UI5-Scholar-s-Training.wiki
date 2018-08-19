@@ -39,13 +39,13 @@ var foo = true;  // foo is now a boolean
 var foo = {firstName:"John", lastName:"Doe"};    // Object
 ````
 **Operator**
-+	Addition
+<pre>+	Addition
 -	Subtraction
 *	Multiplication
 /	Division
 %	Modulus (Remainder)
 ++	Increment
---	Decrement
+--	Decrement</pre>
 
 * ### Conditions
 * ### Loops
