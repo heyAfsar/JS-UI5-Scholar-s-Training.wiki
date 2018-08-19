@@ -1,3 +1,36 @@
 ## Welcome to the JS-UI5-Scholar-s-Training wiki!
 
-## Day 1 Agenda
+# Agenda:
+
+## Day 1:
+* HTML
+* CSS
+* JavaScript 
+
+## Day 2:
+* JavaScript Advanced concepts
+* Introduction to SAP UI5
+* Familiarize with MVC concepts.
+
+## Day 3:
+
+> Walkthrough – 
+* 	Web IDE tour
+* 	Project Structure
+* 	Sap Demo Kit
+> Other online references
+
+> Project creation
+
+> Visual Editor
+
+> Hands on:
+* 	Exploring SAP UI5 controls
+* 	i18n
+*	Data binding
+* 	Navigation
+* 	Routing
+
+## Day 4:
+Develop a UI5 Application
+
