@@ -52,10 +52,27 @@ var foo = {firstName:"John", lastName:"Doe"};    // Object
      //statements
 }else  if ( cond<sup>n</sup>){
      //statements
-}else { // stmt }<pre>
+}else { // stmt }</pre>
 * ### Loops
+<pre>
 while( cond<sup>n</sup> ){
      //stmt
+}</pre>
+<pre>
+do{
+     //stmt
+}while( cond<sup>n</sup> )
+</pre>
+</pre>
+
+<pre>
+for(initial<sup>n</sup> ; cond<sup>n</sup>; updat<sup>n</sup>; ){
+    //execu<sup>n</sup>;
 }
+</pre>
+<pre>
+
+</pre>
+
 * ### Methods
 
