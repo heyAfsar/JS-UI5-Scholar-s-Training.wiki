@@ -18,6 +18,7 @@
 * JavaScript Advanced concepts
 * Introduction to SAP UI5
 * Familiarize with MVC concepts.
+* Get familiar with SAP Web IDE Full stack tool.
 
 ## Day 3:
 
