@@ -3,14 +3,16 @@
 # Agenda:
 
 ## Day 1:
-* HTML
-* CSS
-* JavaScript 
-*       Introduction
-*       Basic Syntax
-*       Array
-*       Array functions
-*       functions
+> HTML
+
+> CSS
+
+> JavaScript 
+* Introduction
+* Basic Syntax
+* Array
+* Array functions
+* functions
 
 ## Day 2:
 * JavaScript Advanced concepts
