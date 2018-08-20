@@ -1,2 +1,1 @@
-### It's Too Early For You Buddy, Try finding it Tomorrow !!!
-### **#peace🤘**
+The **Model View Controller** (MVC) concept is used in SAPUI5 to separate the representation of information from the user interaction
