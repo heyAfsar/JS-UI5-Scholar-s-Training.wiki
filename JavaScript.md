@@ -95,4 +95,32 @@ console.log(arr);
 * arr.splice(insertionIndex,removalCount,elementsToInsert)
 * arr.concat(arr2,arr3,...n)
 
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1> Challenge Accepted?</h1>    
+<button onclick="setInterval(typeWriter,50)">Yes</button>
+<p id="demo"></p>
+
+<script>
+var i = 0;
+var txt = 'Hey, Come on! Show me if you can type faster than me :-)';
+var speed = 60;
+function typeWriter(){
+	if(i< txt.length){
+	document.getElementById("demo").innerHTML += txt.charAt(i);
+	i++	
+	}
+	else{
+		clearInterval(typeWriter);
+	}
+
+}
+</script>
+
+</body>
+</html>
+````
 
