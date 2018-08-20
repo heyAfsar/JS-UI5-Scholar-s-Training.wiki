@@ -8,6 +8,6 @@ Model, view, and controller are assigned the following roles:
 * The **model** manages the application data.
 * The **controller** reacts to view events and user interaction by modifying the view and model.
 
-<img src="https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/91/f233476f4d1014b6dd926db0e91070/loio1eb216151b1b41f1979b7b6c969670df_LowRes.png" />
+<img src="https://blogs.sap.com/wp-content/uploads/2015/09/mvc_799737.png" />
 
 
