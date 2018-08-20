@@ -6,6 +6,11 @@
 * HTML
 * CSS
 * JavaScript 
+*       Introduction
+*       Basic Syntax
+*       Array
+*       Array functions
+*       functions
 
 ## Day 2:
 * JavaScript Advanced concepts
