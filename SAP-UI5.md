@@ -1,6 +1,6 @@
 Welcome to the JS-UI5-Scholars-Training wiki!
 # SAP UI5
-
+SAP UI5 is the development tool from **SAP toolkit,** offering various features that the users can use to **enhance** their **user** **experience** to create apps with rich user interfaces for **Web business applications**.
 ## MVC Concepts
 The **Model View Controller** (MVC) concept is used in SAPUI5 to separate the representation of information from the user interaction.
 Model, view, and controller are assigned the following roles:
