@@ -74,5 +74,25 @@ for(initial<sup>n</sup> ; cond<sup>n</sup>; updat<sup>n</sup>; ){
 
 </pre>
 
-* ### Methods
+* ### Arrays
+````
+//declaration
+var arr = ["farhan","raju", "chatur", "rancho"];
+````
+**iterating through Array**
+```
+arr.forEach(printFun);
+function printFun(arr){
+console.log(arr);
+}
+````
+**some functions**
+* arr.toString()
+* arr.join()
+* arr.pop()
+* arr.push()
+* arr.splice(removefromindex,numberOfElements)
+* arr.splice(insertionIndex,removalCount,elementsToInsert)
+* arr.concat(arr2,arr3,...n)
+
 
