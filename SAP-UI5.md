@@ -12,4 +12,6 @@ Model, view, and controller are assigned the following roles:
 
 <img src="https://blogs.sap.com/wp-content/uploads/2015/09/mvc_799737.png" />
 
-
+```
+https://accounttrial.int.sap.hana.ondemand.com/cockpit
+````
