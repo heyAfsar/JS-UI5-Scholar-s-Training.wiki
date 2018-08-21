@@ -124,4 +124,14 @@ function typeWriter(){
 </body>
 </html>
 ````
+```
+Event and Event Handler:
+      Define function simply
+Add click event handler on any item dynamically.
+element.addEventListener("click", myFunction);
+
+Remove event handler:
+element.removeEventListener("mousemove", myFunction);
+````
+
 
