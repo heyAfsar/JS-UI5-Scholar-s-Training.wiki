@@ -90,6 +90,44 @@ background-color: yellow;
 
 
 > Exercise: 
+*  Different Selectors in CSS
+```
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>This is the title</title>
+      <style>
+      [placeholder]{   // changes the input fields css  // attribute selector- type #1 ([])
+      	color:blue;
+      	padding: 1rem;
+      }
+      ::placeholder{
+      	color : red;             //changes the placeholder's css // attribute selector- type #2 (::)
+      	padding:;
+      }
+      #submit:hover{
+      	font-size: 20px;	//pseudo Class (:)
+      }
+
+
+  </style>
+   </head>	
+   <body>
+      <h1>This is a heading</h1>
+      <p placeholder="kuch b">Content goes here.....</p>
+      
+      <input placeholder="1st">
+      <input >
+      <input placeholder="2nd">
+      <input placeholder="3rd">
+      <input>
+      <input />
+      <input type="text" />
+      <input type="submit" id="submit" value="Click me!"/>
+
+   </body>	
+</html>
+````
 
 * For typing text 👍 
 ```
