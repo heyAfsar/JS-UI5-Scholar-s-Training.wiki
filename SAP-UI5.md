@@ -6,9 +6,9 @@ SAP Fiori is the design language that brings great user experiences to **enterpr
 ## MVC Concepts
 The **Model View Controller** (MVC) concept is used in SAPUI5 to separate the representation of information from the user interaction.
 Model, view, and controller are assigned the following roles:
-* The **view** is responsible for defining and rendering the UI.
-* The **model** manages the application data.
-* The **controller** reacts to view events and user interaction by modifying the view and model.
+* The **view** is responsible for defining and rendering the **UI**.
+* The **model** manages the application **data**.
+* The **controller** reacts to view events and user **interaction** by modifying the view and model.
 
 <img src="https://blogs.sap.com/wp-content/uploads/2015/09/mvc_799737.png" />
 
