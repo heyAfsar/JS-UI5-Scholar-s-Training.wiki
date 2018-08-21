@@ -133,5 +133,23 @@ element.addEventListener("click", myFunction);
 Remove event handler:
 element.removeEventListener("mousemove", myFunction);
 ````
+```
+<!DOCTYPE html>
+<html>
+<body>
 
+<H3>Change the text of Button on double click!</H3>
 
+<button id="demo">Double-click me.</button>
+
+<script>
+document.getElementById("demo").addEventListener("dblclick", function(){myFunction(10)});
+
+function myFunction(x) {
+    document.getElementById("demo").innerHTML = "I was double-clicked! with value of x= " + x;
+}
+</script>
+
+</body>
+</html>
+````
