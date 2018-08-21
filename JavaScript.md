@@ -153,3 +153,15 @@ function myFunction(x) {
 </body>
 </html>
 ````
+```function emp(fname,lname,gender,designation,salary){
+       
+        this.firstname = fname;
+        this.lastname = lname;
+        this.gender = gender;
+        this.designation = designation;
+        this.salary = salary;        
+        this.promote=function(){
+              this.salary += 10000
+        }
+}
+````
