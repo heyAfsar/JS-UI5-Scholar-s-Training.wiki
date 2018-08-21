@@ -89,4 +89,39 @@ background-color: yellow;
 ````
 
 
+> Exercise: 
+
+* For typing text 👍 
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1> Challenge Accepted?</h1>
+
+<button onclick="typeWriter()">Yes</button>      
+
+
+<p id="demo"></p>
+
+<script>
+var i = 0;
+var txt = 'Hey, Come on! Show me if you can type faster than me :-)';
+var speed = 60;
+
+
+function typeWriter() {
+  if (i < txt.length) {
+    document.getElementById("demo").innerHTML += txt.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
+}
+
+</script>
+
+</body>
+</html>
+
+````
 
