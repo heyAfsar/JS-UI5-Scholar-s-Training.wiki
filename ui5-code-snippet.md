@@ -350,9 +350,9 @@ sap.ui.define([
 				"pattern": "RouteView1",
 				"target": ["TargetView1"]
 			}, {
-				"name": "view2",
+				"name": "view2", // here we added a new route(which you will pass in the navTo() method and  the pattern "view2" that would appear on the url and the target is defined below.. see
 				"pattern": "view2",
-				"target": ["TargetView2"]
+				"target": ["TargetView2"] // check for this target name in the targets key's value
 			}],
 			"targets": {
 				"TargetView1": {
@@ -361,11 +361,11 @@ sap.ui.define([
 					"clearControlAggregation": false,
 					"viewName": "View1"
 				},
-				"TargetView2": {
+				"TargetView2": { // yes, correct! now check the viewName where you want to navigate.
 					"viewType": "XML",
 					"transition": "slide",
 					"clearControlAggregation": false,
-					"viewName": "View2"
+					"viewName": "View2" // Right! Be careful here! as it is also case sensitive.
 				}
 			}
 		}
