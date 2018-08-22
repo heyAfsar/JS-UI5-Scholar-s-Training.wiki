@@ -91,3 +91,22 @@ sap.ui.define([
 });
 ````
 
+
+```
+sap.ui.define([ "sap/ui/core/mvc/Controller", "sap/m/MessageToast" ], 
+		function( Controller, MessageToast) {
+	"use strict";
+
+	return Controller.extend("ui5training.View1", {
+		
+		handleClick : function(oEvent) {
+			var sum = this.getView().byId("first").getValue() + this.getView().byId("second").getValue();
+			MessageToast.show("the sum is:" + sum);
+		},
+		handleClick2 : function(oEvent){
+			alert("I was also clicked!");
+		}
+		
+	});
+});
+````
