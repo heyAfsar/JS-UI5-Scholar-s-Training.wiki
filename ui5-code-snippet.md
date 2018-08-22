@@ -111,7 +111,7 @@ sap.ui.define([ "sap/ui/core/mvc/Controller", "sap/m/MessageToast" ],
 });
 ````
 
-> full fledge Page
+> full fledge Page, update view.xml
 ```
 <mvc:View controllerName="com.sap.UI5Training.controller.View1" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m">
 	<!--//App has "backgroundColor" property and "pages" aggregation-->
@@ -142,4 +142,31 @@ sap.ui.define([ "sap/ui/core/mvc/Controller", "sap/m/MessageToast" ],
 		</pages>
 	</App>
 </mvc:View>
+````
+
+> update controller.js
+
+```
+sap.ui.define([
+	"sap/ui/core/mvc/Controller"
+], function (Controller) {
+	"use strict";
+	//1st argument is controller's full path and name
+	return Controller.extend("com.sap.UI5Training.controller.View1", {
+		//function to navigate from one page to another in an app. using "to" method. Syntax: app.to(page);
+		NavToNextPage: function (oEvent) {
+			this.getView().byId("idAppControl").to(this.getView().byId("page2"));
+		},
+		//function to navigate from current page to previous page in the app. using "back" method. Syntax: app.back();
+		moveBack: function () {
+			this.getView().byId("idAppControl").back();
+		},
+		
+		//function to route from one view to another
+		routeToNextView: function (oEvent) {
+			var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+			oRouter.navTo("view2");
+		}
+	});
+});
 ````
