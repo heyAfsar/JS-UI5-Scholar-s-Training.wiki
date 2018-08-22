@@ -170,3 +170,205 @@ sap.ui.define([
 	});
 });
 ````
+
+## Routing
+
+> Update View1.view.xml
+
+```
+<mvc:View controllerName="com.sap.UI5Training.controller.View1" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m">
+	<!--//App has "backgroundColor" property and "pages" aggregation-->
+	<App id="idAppControl" backgroundColor="#ffeeff">
+		<!--// pages has "Page" Aggregation , notice the lowercase of pages and upperCase of Page.-->
+		<pages>
+			<!--//Page has properties like title, showNavButton,etc and aggregations like headerContent, content , footer-->
+			<Page title="{i18n>page0}" id="page1">
+				<headerContent>
+					<Button icon="sap-icon://action" tooltip="Share"/>
+					<!--// showing use of icon , explore sap icon explorer-->
+				</headerContent>
+				<content>
+					<!--// using tile with header, subheader property and "press" Event and handling it with a userDefined method., check that method in controller-->
+					<GenericTile header="Click on me" subheader="To visit next page" press="NavToNextPage"></GenericTile>
+					<!-- use class and add some sap defined css for margin here-->
+				</content>
+				<footer>
+					<Toolbar>
+						<ToolbarSpacer/>
+					<!--	on press of this button eventHandler function,"routeToNextView" is invoked which is present in controller. Go check there- it's definition.-->
+						<Button text="Go to next view" type="Accept" press="routeToNextView"/>
+					</Toolbar>
+				</footer>
+			</Page>
+		<!--	this page has navButton which will redirect it to the previous page, check definition of moveBack function in the controller--> 
+			<Page title="{i18n>page2}" id="page2" showNavButton="true" navButtonTap="moveBack">
+				<content>
+					<!--you add some content here..-->
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>
+````
+
+> Update View1.controller.js
+```
+sap.ui.define([
+	"sap/ui/core/mvc/Controller"
+], function (Controller) {
+	"use strict";
+	//1st argument is controller's full path and name
+	return Controller.extend("com.sap.UI5Training.controller.View1", {
+		//function to navigate from one page to another in an app. using "to" method. Syntax: app.to(page);
+		NavToNextPage: function (oEvent) {
+			this.getView().byId("idAppControl").to(this.getView().byId("page2"));
+		},
+		//function to navigate from current page to previous page in the app. using "back" method. Syntax: app.back();
+		moveBack: function () {
+			this.getView().byId("idAppControl").back();
+		},
+		
+		//function to route from one view to another
+		routeToNextView: function (oEvent) {
+			// getting the router object. check in Component.js file whether you have initialized the Router or not.
+			var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+			// oRouter.navTo("ROUTENAME") navigates to the particular Route. #selfAssignment=Do check how to pass argument(s) while navigating.
+			oRouter.navTo("view2");
+		}
+	});
+});
+````
+
+> Create another view View2.view.xml
+```
+<mvc:View controllerName="com.sap.UI5Training.controller.View2" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m">
+	<!--Simple view with a List having some hardcoded list items-->
+	<List headerText="Training">
+	<!--	#selfAssignment= Do Check how to use CustomListItem -->
+		<StandardListItem title="Java" />
+		<StandardListItem title="JS"/>
+		<StandardListItem title="UI5"/>
+		<StandardListItem title="Agile" />
+	</List>
+</mvc:View>
+````
+> Create controller for it, View2.controller.js
+```
+sap.ui.define([
+	"sap/ui/core/mvc/Controller", "sap/ui/model/json/JSONModel"
+], function (Controller, JSONModel) {
+	"use strict";
+	//1st argument is controller's full path and name
+	return Controller.extend("com.sap.UI5Training.controller.View2", {
+		onInit: function (evt) {
+				// do whatever you want
+
+			}
+			//Hint: for navigation with arguments, you will require something like this.getRouter().attachRoutePatternMatched(this.onRouteMatched, this);
+	});
+});
+````
+> Update manifest.json file:
+```
+{
+	"_version": "1.8.0",
+	"sap.app": {
+		"id": "com.sap.UI5Training",
+		"type": "application",
+		"i18n": "i18n/i18n.properties",
+		"applicationVersion": {
+			"version": "1.0.0"
+		},
+		"title": "{{appTitle}}",
+		"description": "{{appDescription}}",
+		"resources": "resources.json",
+		"ach": "ach",
+		"sourceTemplate": {
+			"id": "ui5template.basicSAPUI5ApplicationProject",
+			"version": "1.40.12"
+		}
+	},
+	"sap.ui": {
+		"technology": "UI5",
+		"icons": {
+			"icon": "",
+			"favIcon": "",
+			"phone": "",
+			"phone@2": "",
+			"tablet": "",
+			"tablet@2": ""
+		},
+		"deviceTypes": {
+			"desktop": true,
+			"tablet": true,
+			"phone": true
+		},
+		"supportedThemes": ["sap_hcb", "sap_belize"]
+	},
+	"sap.ui5": {
+		"rootView": {
+			"viewName": "com.sap.UI5Training.view.View1",
+			"type": "XML"
+		},
+		"dependencies": {
+			"minUI5Version": "1.30.0",
+			"libs": {
+				"sap.ui.layout": {},
+				"sap.ui.core": {},
+				"sap.m": {}
+			}
+		},
+		"contentDensities": {
+			"compact": true,
+			"cozy": true
+		},
+		"models": {
+			"i18n": {
+				"type": "sap.ui.model.resource.ResourceModel",
+				"settings": {
+					"bundleName": "com.sap.UI5Training.i18n.i18n"
+				}
+			}
+		},
+		"resources": {
+			"css": [{
+				"uri": "css/style.css"
+			}]
+		},
+		"routing": {
+			"config": {
+				"routerClass": "sap.m.routing.Router",
+				"viewType": "XML",
+				"async": true,
+				"viewPath": "com.sap.UI5Training.view",
+				"controlAggregation": "pages",
+				"controlId": "idAppControl",
+				"clearControlAggregation": false
+			},
+			"routes": [{
+				"name": "",
+				"pattern": "RouteView1",
+				"target": ["TargetView1"]
+			}, {
+				"name": "view2",
+				"pattern": "view2",
+				"target": ["TargetView2"]
+			}],
+			"targets": {
+				"TargetView1": {
+					"viewType": "XML",
+					"transition": "slide",
+					"clearControlAggregation": false,
+					"viewName": "View1"
+				},
+				"TargetView2": {
+					"viewType": "XML",
+					"transition": "slide",
+					"clearControlAggregation": false,
+					"viewName": "View2"
+				}
+			}
+		}
+	}
+}
+````
