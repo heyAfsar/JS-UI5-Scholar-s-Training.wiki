@@ -100,7 +100,7 @@ sap.ui.define([ "sap/ui/core/mvc/Controller", "sap/m/MessageToast" ],
 	return Controller.extend("ui5training.View1", {
 		
 		handleClick : function(oEvent) {
-			var sum = this.getView().byId("first").getValue() + this.getView().byId("second").getValue();
+			var sum = parseInt(this.getView().byId("first").getValue()) + parseInt(this.getView().byId("second").getValue());
 			MessageToast.show("the sum is:" + sum);
 		},
 		handleClick2 : function(oEvent){
