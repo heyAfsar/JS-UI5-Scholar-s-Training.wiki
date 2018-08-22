@@ -110,8 +110,8 @@ sap.ui.define([ "sap/ui/core/mvc/Controller", "sap/m/MessageToast" ],
 	});
 });
 ````
-
-> full fledge Page, update view.xml
+## full fledge Page
+> update view.xml
 ```
 <mvc:View controllerName="com.sap.UI5Training.controller.View1" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m">
 	<!--//App has "backgroundColor" property and "pages" aggregation-->
