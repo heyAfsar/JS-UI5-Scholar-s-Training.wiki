@@ -45,5 +45,11 @@
 ### git Repo
 ```
 https://git.int.sap.hana.ondemand.com/i328377sapdev/contactapp
+
+````
+
+### repository browser
+```
+https://git.int.sap.hana.ondemand.com/plugins/gitiles/i328377sapdev%2Fcontactapp
 ````
 
