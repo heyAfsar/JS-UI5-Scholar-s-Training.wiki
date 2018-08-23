@@ -42,3 +42,8 @@
 ## Day 4:
 * Develop a UI5 Application
 
+### git Repo
+```
+https://git.int.sap.hana.ondemand.com/i328377sapdev/contactapp
+````
+
