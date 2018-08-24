@@ -429,4 +429,7 @@ z(1234);
 **[Complete Guide](https://www.sitepoint.com/shorthand-javascript-techniques/)**
 
 ## Prototypes In JavaScript
+### these images should remind you guys everything we discussed regarding Prototypes
+![](https://ibb.co/dMg6xe)
+
 
