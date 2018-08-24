@@ -19,4 +19,4 @@ https://accounttrial.int.sap.hana.ondemand.com/cockpit
 ***
 
 
-## [Data Binding Notes](http://hungry-kare-bd9078.netlify.com/)
+## [Data Binding Notes](https://heyafsar.netlify.com/)
