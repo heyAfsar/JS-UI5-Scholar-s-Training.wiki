@@ -430,6 +430,10 @@ z(1234);
 
 ## Prototypes In JavaScript
 ### these images should remind you guys everything we discussed regarding Prototypes
-![](https://ibb.co/dMg6xe)
+**use the dot(.) operator wisely and you'll be able to traverse through through the entire diagram below**
+![](https://image.ibb.co/fP8VOK/Screenshot_348.png)
+
+**Achieving Inherritance Like Functionality In Javascript Using Prototypes**
+![](https://image.ibb.co/jNZ4iK/Screenshot_349.png)
 
 
