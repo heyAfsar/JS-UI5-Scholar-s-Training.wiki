@@ -40,8 +40,7 @@
 * 	Routing
 
 ## Day 4:
-![](https://ibb.co/kwO07e)
-
+![](https://image.ibb.co/fZ2Gfz/day_4_agenda.jpg)
 ### git Repo
 ```
 https://git.int.sap.hana.ondemand.com/i328377sapdev/contactapp
