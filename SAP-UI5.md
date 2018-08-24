@@ -15,19 +15,8 @@ Model, view, and controller are assigned the following roles:
 ```
 https://accounttrial.int.sap.hana.ondemand.com/cockpit
 ````
-<frameset>
-  <frame src="http://hungry-kare-bd9078.netlify.com/">
-</frameset>
 
 ***
 
 
-<!DOCTYPE html>
-<html>
-
-
-<frameset>
-  <frame src="http://hungry-kare-bd9078.netlify.com/">
-</frameset>
-
-</html>
+## [Data Binding Notes](http://hungry-kare-bd9078.netlify.com/)
