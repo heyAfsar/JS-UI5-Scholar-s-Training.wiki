@@ -19,3 +19,15 @@ https://accounttrial.int.sap.hana.ondemand.com/cockpit
   <frame src="http://hungry-kare-bd9078.netlify.com/">
 </frameset>
 
+***
+
+
+<!DOCTYPE html>
+<html>
+
+
+<frameset>
+  <frame src="http://hungry-kare-bd9078.netlify.com/">
+</frameset>
+
+</html>
