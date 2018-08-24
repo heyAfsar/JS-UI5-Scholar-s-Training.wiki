@@ -18,6 +18,5 @@ https://accounttrial.int.sap.hana.ondemand.com/cockpit
 
 ***
 
-http://saphanatutorial.com/sapui5-controller-lifecycle-methods/
 ## [life Cycle Methods](http://saphanatutorial.com/sapui5-controller-lifecycle-methods/)
 ## [Data Binding Notes](https://heyafsardm.netlify.com/)
