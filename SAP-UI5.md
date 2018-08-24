@@ -12,11 +12,10 @@ Model, view, and controller are assigned the following roles:
 
 <img src="https://blogs.sap.com/wp-content/uploads/2015/09/mvc_799737.png" />
 
-
+>  ### [life Cycle Methods](http://saphanatutorial.com/sapui5-controller-lifecycle-methods/)
+> ### [Data Binding Notes](https://heyafsardm.netlify.com/)
 ***
 ## Important Links & References
-### [life Cycle Methods](http://saphanatutorial.com/sapui5-controller-lifecycle-methods/)
-### [Data Binding Notes](https://heyafsardm.netlify.com/)
 ### [Contact App GitHub Repository](https://github.com/heyAfsar/contactApp)
 ### [SAP UI5 Demo KIt](https://sapui5.hana.ondemand.com)
 ### [HANA Trial Accout Cockpit](https://accounttrial.int.sap.hana.ondemand.com/cockpit) 
