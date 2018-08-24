@@ -41,14 +41,10 @@
 
 ## Day 4:
 ![](https://image.ibb.co/fZ2Gfz/day_4_agenda.jpg)
-### git Repo
-```
-https://git.int.sap.hana.ondemand.com/i328377sapdev/contactapp
 
-````
-
-### repository browser
-```
-https://git.int.sap.hana.ondemand.com/plugins/gitiles/i328377sapdev%2Fcontactapp
-````
-
+## Important Links
+** [SAP UI5 Demo KIt](https://sapui5.hana.ondemand.com)**
+**[HANA Trial Accout Cockpit](https://accounttrial.int.sap.hana.ondemand.com/cockpit)**
+**[XML Validation Tool](https://xmlvalidation.com)**
+**[JSON Editor Tool](https://jsoneditoronline.org/)**
+**[JS Beautifier](http://jsbeautifier.org)**
