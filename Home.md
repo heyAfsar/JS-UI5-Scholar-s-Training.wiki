@@ -39,6 +39,12 @@
 * 	Navigation
 * 	Routing
 
+> Debbging & Chrome Debugger Hands On
+
+> SAP Demo Kit Walk Through
+
+> SAP Hana Cockpit 
+
 ## Day 4:
 ![](https://image.ibb.co/fZ2Gfz/day_4_agenda.jpg)
 
