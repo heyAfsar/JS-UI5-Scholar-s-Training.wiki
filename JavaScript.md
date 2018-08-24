@@ -158,3 +158,214 @@ function myFunction(x) {
 </body>
 </html>
 ````
+
+***
+
+## Objects In detail
+**An object is an unordered list of primitive data types (and sometimes reference data types) that is stored as a series of name-value pairs. 
+Each item in the list is called a property (functions are called methods).**
+
+### Objects are Variables Containing Variables 
+``` 
+var rand = "value"; 
+````	
+### Sample JavaScript Object
+```
+var myFirstObject = {
+           firstName: "Gabbar", 
+           lastName: "Singh"
+};
+````
+
+### Objects Are Mutable	
+```			
+var person = {
+       firstName:"Arjun", 
+       lastName:"Reddy", 
+       profession:"surgeon"
+}
+
+var x = person;
+x.profession= ""Unemployed"";           // This will change both x.professionand person.profession"""		
+````
+### creating multiple objects	
+```	
+var emp1 = {};
+        emp1.firstname = "charith";
+        emp1.lastname = "reddy";
+        emp1.gender = "male";
+        emp1.designation = "Developer";
+var emp2 = {};
+        emp2.firstname = "Veera";
+        emp2.lastname = "Raghavan";
+        emp2.gender = "male";
+        emp2.designation = "Senior Developer";
+var emp3 = {};
+        emp3.firstname = "Vanita";
+        emp3.lastname = "Bhat";
+        emp3.gender = "Female";
+        emp3.designation = "Manager";	
+````
+
+***
+
+## Functions 
+### Better Way Of Creating Multiple Objects With Same Template
+```
+function emp(fname,lname,gender,designation){
+        var emp1 = {};
+        emp1.firstname = fname;
+        emp1.lastname = lname;
+        emp1.gender = gender;
+        emp1.designation = designation;
+                return emp1;
+}
+
+var z = new emp("Arjun","Reddy","Male","surgeon")
+````		
+### Introduction To Constructor Function
+```
+function emp(fname,lname,gender,designation,salary){
+       
+        this.firstname = fname;
+        this.lastname = lname;
+        this.gender = gender;
+        this.designation = designation;
+        this.salary = salary
+}
+````
+### Generator Functions
+```
+function* generator(i) {
+  console.log("i'm covered");
+    console.log("i'm covered no matter what");
+  yield i;
+  yield i + 10;
+}
+
+var gen = generator(10);
+
+console.log(gen.next().value);
+// expected output: 10
+
+console.log(gen.next().value);`
+// expected output: 20
+
+````
+### function.call() //making 'this' to point to our object or scope
+```
+var person = {
+    fullName: function() {
+        return this.firstName + " " + this.lastName;
+    }
+}
+var person1 = {
+    firstName:"John",
+    lastName: "Doe",
+}
+var person2 = {
+    firstName:"Mary",
+    lastName: "Doe",
+}
+person.fullName.call(person1); //call(object,"other objects","other objects")
+````
+### function.apply() // simialr as call(), 
+```
+var person = {
+    fullName: function() {
+        return this.firstName + " " + this.lastName;
+    }
+}
+var person1 = {
+    firstName:"John",
+    lastName: "Doe",
+}
+var person2 = {
+    firstName:"Mary",
+    lastName: "Doe",
+}
+person.fullName.apply(person1); //apply(object,[array of objects])
+````
+### Getter and Setter Functions : works as visible attributes of an object
+```
+var person = {
+    firstName: 'J',
+    lastName: 'D',
+    get fullName() {
+        return this.firstName + ' ' + this.lastName;
+    },
+    set fullName (name) {
+        var words = name.toString().split(' ');
+        this.firstName = words[0] || '';
+        this.lastName = words[1] || '';
+    }
+}
+
+person.fullName = 'Jagga Daaku';
+console.log(person.firstName); 
+console.log(person.lastName);
+````
+**doing the same thing using Object.defineProperty**
+```
+var person = {
+    firstName: 'Arjun',
+    lastName: 'Reddy'
+};
+
+Object.defineProperty(person, 'fullName', {
+    get: function() {
+        return firstName + ' ' + lastName;
+    },
+    set: function(name) {
+        var words = name.split(' ');
+        this.firstName = words[0] || '';
+        this.lastName = words[1] || '';
+    }
+});
+````
+### Making Object from one Constructor Function Type Alter Objects of Another Function
+**emp Constructor Function**
+```
+function emp(fname,lname,gender,designation,salary){
+       
+        this.firstname = fname;
+        this.lastname = lname;
+        this.gender = gender;
+        this.designation = designation;
+        this.salary = salary;        
+        this.promote=function(){
+              this.salary += 10000
+        }
+}
+````
+Objects Using emp Constructor Function
+```
+var a = new emp("raju","rastogi","male","engineer",10000);
+var b = new emp("farhaan","qureshi","male","wildlife photographer",5000);
+````
+**mgr Constructor Function**
+```
+function manager(name){
+this.name = name
+}
+````
+**Objects Using emp Constructor Function**
+```
+var boss= new manager("DK Bose");
+````
+**assigning emp's promote function to boss using emp's object 'a'**
+```
+boss.promote = a.promote;
+```
+**trying to call 'promote' function from mgr**
+```
+boss.promote(); //dosen't work since 'this.salary is not an attribute in mgr'
+
+boss.promote.call(b); //works since 'this.salary' refers to object b's salary as we passed it using call() or apply()
+
+````
+**hence, the manager can increase the salary of employee's now**
+
+***
+
+_
