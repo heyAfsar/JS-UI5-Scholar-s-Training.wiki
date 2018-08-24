@@ -15,3 +15,7 @@ Model, view, and controller are assigned the following roles:
 ```
 https://accounttrial.int.sap.hana.ondemand.com/cockpit
 ````
+<frameset>
+  <frame src="http://hungry-kare-bd9078.netlify.com/">
+</frameset>
+
