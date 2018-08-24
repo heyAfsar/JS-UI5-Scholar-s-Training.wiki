@@ -95,6 +95,7 @@ console.log(arr);
 * arr.splice(insertionIndex,removalCount,elementsToInsert)
 * arr.concat(arr2,arr3,...n)
 
+### typing Challange Program
 ```
 <!DOCTYPE html>
 <html>
@@ -124,6 +125,8 @@ function typeWriter(){
 </body>
 </html>
 ````
+
+### Event and Event Handler
 ```
 Event and Event Handler:
       Define function simply
@@ -133,6 +136,8 @@ element.addEventListener("click", myFunction);
 Remove event handler:
 element.removeEventListener("mousemove", myFunction);
 ````
+
+### Event : Doubble Click
 ```
 <!DOCTYPE html>
 <html>
@@ -152,17 +157,4 @@ function myFunction(x) {
 
 </body>
 </html>
-````
-```
-function emp(fname,lname,gender,designation,salary){
-       
-        this.firstname = fname;
-        this.lastname = lname;
-        this.gender = gender;
-        this.designation = designation;
-        this.salary = salary;        
-        this.promote=function(){
-              this.salary += 10000
-        }
-}
 ````
