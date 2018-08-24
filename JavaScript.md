@@ -38,6 +38,27 @@ var foo = true;  // foo is now a boolean
 
 var foo = {firstName:"John", lastName:"Doe"};    // Object
 ````
+### Let Vs Var
+**let helps us create block scoped objects whereas var creates global objects**
+```
+q.sc = function(){
+ let l = "outer let l"; 
+        i = "outer i"
+ function z(){
+        let afsar = "inner let r";
+        t = "inner t"
+        console.log(l);
+        console.log(i);
+        console.log(afsar);
+        console.log(t);
+ };z();
+console.log("\n"+l);
+        console.log(i);
+        console.log(t);
+        
+        console.log(afsar);
+}
+````
 **Operator**
 <pre>+	Addition
 -	Subtraction
@@ -323,6 +344,22 @@ Object.defineProperty(person, 'fullName', {
     }
 });
 ````
+### Closure Functions | Private Variables
+```
+var person = function () {
+
+  var fullName = "A B";
+
+  return { 
+    setFullName : function (name) {
+      fullName = name;
+    },
+    getFullName : function () {
+     return fullName; 
+    }
+  }; 
+}();
+````
 ### Making Object from one Constructor Function Type Alter Objects of Another Function
 **emp Constructor Function**
 ```
@@ -368,4 +405,28 @@ boss.promote.call(b); //works since 'this.salary' refers to object b's salary as
 
 ***
 
-_
+## Some Hacks
+### Iterating Through Arrays
+```
+var numbers = [4, 9, 16, 25];
+numbers.forEach(myFunction);
+
+````
+
+### Printing Dynamic Values Within Strings
+```
+var z = function(val){
+        var a = function(x){
+                console.log(`printing number ${x}, ${val}`)
+        }
+        a(9); 
+}
+
+z(1234); 
+
+````
+### Short Hand Properties
+**[Complete Guide](https://www.sitepoint.com/shorthand-javascript-techniques/)**
+
+## Prototypes In JavaScript
+
